@@ -1,0 +1,31 @@
+study,controller,family,metric,cycle,soc0,DP,ctrl,source,ratio_pct,in_range,verification_record
+[80],"Rule-based, original",C,Equivalent H2 (g/100 km),WLTC,-,1198.0,1377.0,[80],87.00072621641249,yes,A: author finding
+[80],"Rule-based, DP-improved",C,Equivalent H2 (g/100 km),WLTC,-,1198.0,1288.0,[80],93.01242236024845,yes,A: author finding
+[81],Adaptive state machine,C,Total cost ($),e-TESC,-,0.6,0.723,[81],82.98755186721992,yes,A: author finding
+[81],Game-theoretic EMS,C,Total cost ($),e-TESC,-,0.6,0.68,[81],88.23529411764706,yes,A: author finding
+[33],Multi-agent Q-learning,AI,H2 (g),NEDC,0.6,85.38,91.94,[33] Table 4,92.86491189906461,yes,A: author finding
+[33],Multi-agent Q-learning,AI,H2 (g),NEDC,0.3,107.84,122.0,[33] Table 5,88.39344262295081,yes,A: author finding
+[33],Multi-agent Q-learning,AI,H2 (g),NEDC,0.9,61.7,67.75,[33] Table 5,91.07011070110701,yes,A: author finding
+[33],Multi-agent Q-learning,AI,H2 (g),UDDS,0.3,103.83,118.53,[33] Table 5,87.59807643634522,yes,A: author finding
+[33],Multi-agent Q-learning,AI,H2 (g),UDDS,0.6,80.69,89.94,[33] Table 5,89.71536579942183,yes,A: author finding
+[33],Multi-agent Q-learning,AI,H2 (g),UDDS,0.9,58.78,65.2,[33] Table 5,90.15337423312883,yes,A: author finding
+[59],RL-adapted hierarchical ECMS,AI,Equivalent H2 (g),Loader cycle,0.8,693.9,712.14,[59] Table 4,97.43870587244082,yes,A: author finding
+[82],Graph-agent hierarchical DRL,AI,Total economic cost (CNY/100 km),Bus route,0.5,406.2394,411.4585,[82] Table 6,98.73156102012719,yes,A: author finding
+[82],Graph-agent hierarchical DRL,AI,Total economic cost (CNY/100 km),Bus route,0.6,405.1268,412.5295,[82] Table 6,98.20553439208591,yes,A: author finding
+[82],Graph-agent hierarchical DRL,AI,Total economic cost (CNY/100 km),Bus route,0.7,407.8458,422.2947,[82] Table 6,96.57847943627993,yes,A: author finding
+[25],"ECMS, minimum-hydrogen setting",C,H2 (g),"Measured power-demand profile of the vehicle, about 3000 s",0.75,67.2,67.34,"[25] Tables 3 and 4 (α = 0), p. 10",99.79209979209979,yes,B: AI proposal accepted
+[25],"Bounded load-following heuristic, minimum-hydrogen setting",C,H2 (g),"Measured power-demand profile of the vehicle, about 3000 s",0.75,67.2,67.8,"[25] Table 2, p. 9; Table 4 (α = 0), p. 10",99.11504424778762,yes,B: AI proposal accepted
+[57],PMP with neural cycle recognition,AI,Equivalent H2 (g),Combined cycle,0.6,221,224,[57] Text on Fig. 11,98.66071428571429,yes,B: AI proposal accepted
+[57],Conventional PMP,C,Equivalent H2 (g),Combined cycle,0.6,221,236,[57] Text on Fig. 11,93.64406779661016,yes,B: AI proposal accepted
+[57],Power following,C,Equivalent H2 (g),Combined cycle,0.6,221,260,[57] Text on Fig. 11,85.0,yes,B: AI proposal accepted
+[97],Multi-feature adaptive ECMS,C,H2 (g),CHTC-C,-,1170.07,1252.94,"[97] Section 4.3, Fig. 14",93.38595623094481,yes,B: AI proposal accepted
+[97],Conventional ECMS,C,H2 (g),CHTC-C,-,1170.07,1367.27,"[97] Section 4.3, Fig. 14",85.5770988904898,yes,B: AI proposal accepted
+[97],Charge-depleting/charge-sustaining rules,C,H2 (g),CHTC-C,-,1170.07,1548.03,"[97] Section 4.3, Fig. 14",75.58445249769062,yes,B: AI proposal accepted
+[118],SAC,AI,Equivalent H2 (g/100 km),Bus route in SUMO,-,5049.67,5286.41,[118] Table 7,95.52172457300891,yes,B: AI proposal accepted
+[118],DDPG,AI,Equivalent H2 (g/100 km),Bus route in SUMO,-,5049.67,5378.72,[118] Table 7,93.88237350150222,yes,B: AI proposal accepted
+[105],Frequency separation with DQN,AI,H2 (g/100 km),NEDC,-,833.4,2251.2,[105] Text on Fig. 14,37.02025586353945,no (reported separately),B: AI proposal accepted
+[105],Frequency separation with DQN,AI,H2 (g/100 km),UDDS,-,571.7,2836.2,[105] Text on Fig. 14,20.157252662012553,no (reported separately),B: AI proposal accepted
+[105],Frequency separation with DQN,AI,H2 (g/100 km),HWFET,-,882.4,932.8,[105] Text on Fig. 14,94.59691252144083,no (reported separately),B: AI proposal accepted
+[105],Frequency separation with Q-learning,AI,H2 (g/100 km),NEDC,-,833.4,2676.1,[105] Text on Fig. 14,31.142333993498,no (reported separately),B: AI proposal accepted
+[105],Frequency separation with Q-learning,AI,H2 (g/100 km),UDDS,-,571.7,2609.5,[105] Text on Fig. 14,21.908411573098295,no (reported separately),B: AI proposal accepted
+[105],Frequency separation with Q-learning,AI,H2 (g/100 km),HWFET,-,882.4,1134.8,[105] Text on Fig. 14,77.75819527670073,no (reported separately),B: AI proposal accepted
